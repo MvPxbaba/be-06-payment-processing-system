@@ -1,0 +1,13 @@
+{
+    "name": "bloomrix/be-06-payment-processing-system",
+    "description": "Object-oriented payment processing application in PHP",
+    "type": "project",
+    "require": {
+        "php": "^8.2"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    }
+}
